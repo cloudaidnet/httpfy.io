@@ -23,7 +23,7 @@ httpfy.io runs these checks from its own servers on the public internet and retu
 - `ip_whois` (ip_address): WHOIS / registry data for a public IPv4 address: ASN, network range, owner organisation and registry.
 - `ip_blacklist_check` (ip_address): Check whether a public IPv4 address is listed on common DNS-based blocklists such as Spamhaus, Barracuda and SpamCop.
 - `mac_vendor_lookup` (mac_address): Identify the manufacturer registered for a MAC address prefix (OUI) using the IEEE registry.
-- `asn_lookup` (query): Look up the autonomous system (ASN) for a public IP address, or details for an ASN such as AS15169: name, country, announced prefixes and address counts.
+- `asn_lookup` (query): Look up the autonomous system (ASN) for a public IP address, details for an ASN such as AS15169 (name, country, announced prefixes and address counts), or find ASNs by network name such as Cloudflare.
 - `bimi_check` (domain): Check the BIMI record of a domain, whether DMARC meets BIMI requirements, and whether the SVG logo and certificate URLs are reachable and well formed.
 - `caa_check` (domain): Find the CAA records that apply to a domain (climbing to parent domains per RFC 8659) and list which certificate authorities may issue certificates.
 - `certificate_transparency_search` (domain): List certificates logged in Certificate Transparency for a domain (via crt.sh): issuer, validity window and names, with a summary by issuer.
