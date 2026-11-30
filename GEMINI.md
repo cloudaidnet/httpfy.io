@@ -10,7 +10,7 @@ httpfy.io runs these checks from its own servers on the public internet and retu
 ## Which tool to use
 
 - `dns_lookup` (domain, record_type): Look up DNS records of one type (A, AAAA, CNAME, MX, NS, SOA, TXT, SRV) for a domain using public resolvers.
-- `dns_propagation_check` (domain_name, query_type): Query a domain on about 40 public resolvers in different regions and report which ones return which answers, to see whether a DNS change has propagated.
+- `dns_propagation_check` (domain_name, query_type): Query a domain's A records (query_type `IP`) or NS records (query_type `Nameserver`) on about 30 public resolvers and report which ones return which answers, to see whether a DNS change has propagated.
 - `dnssec_check` (domain): Validate the DNSSEC chain of trust for a domain from the root down (DS, DNSKEY, RRSIG) and report each zone as secure, insecure or broken.
 - `mx_lookup` (domain): List the mail exchanger (MX) records of a domain with their preferences.
 - `spf_lookup` (domain): Fetch the SPF record of a domain from its authoritative name server and list its mechanisms (ip4, ip6, include, redirect, all).
