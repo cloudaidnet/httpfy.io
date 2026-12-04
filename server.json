@@ -3,7 +3,7 @@
   "name": "io.httpfy/httpfy",
   "title": "HTTPfy network & DNS tools",
   "description": "Free DNS, SPF/DKIM/DMARC, TLS, post-quantum, WHOIS, IP/ASN, blocklist, ping and port checks. No key.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "websiteUrl": "https://httpfy.io/agents",
   "repository": {
     "url": "https://github.com/cloudaidnet/httpfy.io",
