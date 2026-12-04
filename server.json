@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.httpfy/httpfy",
   "title": "HTTPfy network & DNS tools",
-  "description": "Free DNS, SPF/DKIM/DMARC, TLS, WHOIS, IP/ASN, blocklist, ping, traceroute and port checks. No key.",
-  "version": "1.1.2",
+  "description": "Free DNS, SPF/DKIM/DMARC, TLS, post-quantum, WHOIS, IP/ASN, blocklist, ping and port checks. No key.",
+  "version": "1.2.0",
   "websiteUrl": "https://httpfy.io/agents",
   "repository": {
     "url": "https://github.com/cloudaidnet/httpfy.io",
