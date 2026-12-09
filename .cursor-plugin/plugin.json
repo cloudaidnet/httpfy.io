@@ -10,7 +10,7 @@
   "homepage": "https://httpfy.io/agents",
   "repository": "https://github.com/cloudaidnet/httpfy.io",
   "license": "MIT",
-  "icon": "./assets/logo-512.png",
+  "icon": "./assets/logo.svg",
   "keywords": [
     "dns",
     "email",
