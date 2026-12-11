@@ -1,0 +1,35 @@
+{
+  "name": "httpfy",
+  "version": "1.4.0",
+  "description": "Free DNS, SPF/DKIM/DMARC/BIMI/MTA-STS, TLS, post-quantum TLS/SSH, HTTP and security headers, WHOIS, IP/ASN/geolocation, reverse DNS, blocklist, ping, traceroute and port checks over a remote MCP server. No API key.",
+  "author": {
+    "name": "Cloudaid",
+    "url": "https://httpfy.io"
+  },
+  "homepage": "https://httpfy.io/agents",
+  "repository": "https://github.com/cloudaidnet/httpfy.io",
+  "license": "MIT",
+  "keywords": [
+    "dns",
+    "email",
+    "spf",
+    "dkim",
+    "dmarc",
+    "tls",
+    "ssl",
+    "whois",
+    "ip",
+    "asn",
+    "ping",
+    "traceroute",
+    "port",
+    "network",
+    "mcp"
+  ],
+  "displayName": "httpfy",
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://httpfy.io/privacy-policy",
+  "supportUrl": "https://httpfy.io/contact",
+  "documentationUrl": "https://httpfy.io/agents",
+  "termsOfServiceUrl": "https://httpfy.io/terms-of-service"
+}
