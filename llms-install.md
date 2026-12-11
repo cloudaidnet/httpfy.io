@@ -42,6 +42,10 @@ Remote MCP server (Streamable HTTP, no authentication, no API key): `https://htt
 - `domain_health_report` (domain): Grade a domain A to F across 11 checks (name servers, SOA, DNSSEC, MX, SPF, DMARC, CAA, HTTPS certificate, HTTP to HTTPS redirect, HSTS, IPv6), with a reason and fix for each failed check.
 - `mta_sts_check` (domain): Check MTA-STS (TXT record and the HTTPS policy file, mode and MX patterns) and the TLS-RPT reporting record for a domain.
 - `port_check` (host, port): Check whether one TCP port on a public host is open, closed or filtered when tested from httpfy servers on the internet.
+- `http_check` (url): Fetch a URL from httpfy servers and report the final status, the full redirect chain (status and Location of every hop) and the response headers of each hop. Accepts a full URL or a bare host such as example.com (https is assumed).
+- `security_headers_check` (url): Grade a website's HTTP security headers A+ to F: Strict-Transport-Security, Content-Security-Policy (flags unsafe-inline/unsafe-eval), X-Frame-Options or frame-ancestors, X-Content-Type-Options, Referrer-Policy and Permissions-Policy, plus the HTTP to HTTPS redirect, HSTS preload list status, headers that reveal software versions and cookies missing Secure/HttpOnly/SameSite. Gives the header to add for each problem. Accepts a URL or a bare host.
+- `ip_geolocation` (ip_address): Location of a public IPv4 or IPv6 address (city, region, postal code, country with ISO codes, coordinates, timezone), its network (ASN, route, company, network type) and hostname, plus VPN, proxy, Tor exit, relay, hosting, cloud provider, mobile and CDN flags, from offline DB-IP, iptoasn.com, OpenASN and public IP lists. Location is where the address is registered or routed, which can differ from its user's.
+- `reverse_dns` (ip_address): Reverse DNS for a public IPv4 or IPv6 address: its PTR hostnames, and whether each name resolves back to the address (forward-confirmed reverse DNS, FCrDNS), which Gmail and other mail receivers require for sending servers.
 
 ## Limits
 
