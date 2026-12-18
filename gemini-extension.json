@@ -1,6 +1,6 @@
 {
   "name": "httpfy",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Free DNS, SPF/DKIM/DMARC/BIMI/MTA-STS, TLS, post-quantum TLS/SSH, HTTP and security headers, WHOIS, IP/ASN/geolocation, reverse DNS, blocklist, ping, traceroute and port checks over a remote MCP server. No API key.",
   "mcpServers": {
     "httpfy": { "httpUrl": "https://httpfy.io/mcp" }
